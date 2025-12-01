@@ -13,6 +13,7 @@ import Login from './features/Auth/Login.jsx';
 import AddStudent from './features/students/AddStudent.jsx';
 import UpdateStudent from './features/students/UpdateStudent.jsx';
 import Profile from './features/Auth/Profile.jsx';
+import View from './features/students/View.jsx';
 
 
 
@@ -22,6 +23,10 @@ import Profile from './features/Auth/Profile.jsx';
          {
             path:"/home",
             element:<Home></Home>
+         },
+         {
+            path:"/view",
+            element:<View></View>
          },
          {
             path:"/login",

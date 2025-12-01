@@ -188,6 +188,10 @@ function StudentTable() {
                         >
                           Delete
                         </button>
+                        <Link className="btn btn-success" 
+                to="/view"> 
+                <i class="bi bi-plus-circle"></i>
+                View</Link>
                       </td>
                     </tr>
                   ))}
